@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#07111d" />
+  <meta name="description" content="آموزش تبدیل عکس معمولی محصول به عکس حرفه‌ای و سپس ویدیوی تبلیغاتی با ChatGPT و Google Flow" />
+  <title>از عکس خام تا ویدیوی تبلیغاتی | Soheil AI Systems</title>
+  <style>
+    :root{--bg:#050912;--bg2:#07111d;--card:rgba(12,23,38,.78);--line:rgba(255,255,255,.10);--text:#f5f7fb;--muted:#aeb9c8;--blue:#2f8cff;--cyan:#5cc8ff;--gold:#d5a84b;--ok:#3ed6a3;--shadow:0 28px 80px rgba(0,0,0,.45)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--text);background:radial-gradient(circle at 15% 10%,rgba(47,140,255,.18),transparent 26rem),radial-gradient(circle at 88% 20%,rgba(92,200,255,.08),transparent 22rem),linear-gradient(180deg,var(--bg2),var(--bg));font-family:Tahoma,"Segoe UI",Arial,sans-serif;line-height:1.95}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(to bottom,black,transparent 75%)}a{color:inherit}.wrap{width:min(1040px,calc(100% - 28px));margin:auto;position:relative;z-index:1}.hero{padding:70px 0 36px;text-align:center}.brand{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.04);color:#dbe9ff;font-size:13px;letter-spacing:.3px}.dot{width:8px;height:8px;border-radius:50%;background:var(--blue);box-shadow:0 0 18px var(--blue)}h1{margin:22px auto 14px;max-width:900px;font-size:clamp(31px,6vw,64px);line-height:1.25;letter-spacing:-1.6px}.gradient{background:linear-gradient(90deg,#fff 0%,#98ccff 52%,#d7b96c 100%);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{max-width:760px;margin:0 auto;color:var(--muted);font-size:clamp(15px,2.3vw,19px)}.flow{margin:34px auto 0;display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap}.flow span{border:1px solid var(--line);background:rgba(255,255,255,.04);padding:9px 13px;border-radius:12px;font-size:14px}.arrow{color:var(--cyan);font-weight:800}.nav{margin:28px 0 10px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.nav a{text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:9px 13px;background:rgba(255,255,255,.035);color:#dce7f5;font-size:14px}.section{margin:24px 0}.card{background:linear-gradient(180deg,rgba(14,27,44,.86),rgba(7,15,27,.86));border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:var(--shadow);backdrop-filter:blur(18px)}.step-head{display:flex;align-items:flex-start;gap:14px;margin-bottom:14px}.num{flex:0 0 45px;height:45px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(135deg,var(--blue),#195cbd);font-weight:800;font-size:18px;box-shadow:0 10px 28px rgba(47,140,255,.25)}h2{margin:0;font-size:clamp(22px,4vw,31px);line-height:1.45}h3{margin:22px 0 8px;font-size:19px}p{margin:9px 0}.muted{color:var(--muted)}.tip{margin-top:18px;padding:14px 16px;border-right:3px solid var(--gold);background:rgba(213,168,75,.07);border-radius:12px;color:#f2e3bd}.success{border-right-color:var(--ok);background:rgba(62,214,163,.07);color:#c9faea}.prompt-box{margin-top:18px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#030711}.prompt-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.035)}.prompt-title{font-size:14px;color:#cfe4ff;font-weight:700}button{border:0;cursor:pointer;color:#fff;border-radius:10px;padding:9px 13px;background:linear-gradient(135deg,#2f8cff,#1763c8);font-family:inherit;font-weight:700}button:hover{filter:brightness(1.08)}pre{margin:0;padding:19px;direction:ltr;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;color:#dce6f3;font-family:Consolas,Monaco,monospace;font-size:12.7px;line-height:1.78}.settings{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-top:18px}.setting{padding:14px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.035)}.setting b{display:block;color:#fff;margin-bottom:2px}.setting small{color:var(--muted)}.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.link-btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#e9f3ff}.example{margin-top:14px;padding:15px;border-radius:15px;background:rgba(47,140,255,.07);border:1px solid rgba(47,140,255,.18)}.footer{padding:38px 0 48px;text-align:center;color:#8998ab;font-size:13px}.footer strong{color:#dce7f5}.copy-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);opacity:0;pointer-events:none;transition:.25s;padding:11px 16px;border-radius:12px;background:#111c2c;border:1px solid var(--line);color:#fff;z-index:99;box-shadow:var(--shadow)}.copy-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}@media(max-width:760px){.hero{padding-top:46px}.card{padding:19px;border-radius:19px}.settings{grid-template-columns:1fr 1fr}.flow{gap:7px}.flow span{font-size:12px;padding:7px 10px}.prompt-top{align-items:flex-start}pre{font-size:11.5px;padding:15px}}@media(max-width:470px){.settings{grid-template-columns:1fr}.step-head{gap:10px}.num{flex-basis:40px;height:40px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="brand"><span class="dot"></span> SOHEIL AI SYSTEMS</div>
+      <h1><span class="gradient">از یک عکس معمولی محصول، ویدیوی تبلیغاتی بساز</span></h1>
+      <p class="lead">این راهنما یک مسیر ساده و عملی است: اول عکس خام محصولت را با ChatGPT به یک تصویر مرجع تمیز تبدیل کن، بعد همان تصویر را در Google Flow به ویدیوی تبلیغاتی عمودی تبدیل کن.</p>
+      <div class="flow"><span>عکس معمولی</span><b class="arrow">←</b><span>ChatGPT</span><b class="arrow">←</b><span>عکس حرفه‌ای</span><b class="arrow">←</b><span>Google Flow</span><b class="arrow">←</b><span>ویدیوی تبلیغاتی</span></div>
+      <div class="nav"><a href="#step1">مرحله ۱: آماده‌سازی عکس</a><a href="#step2">مرحله ۲: ساخت تصویر حرفه‌ای</a><a href="#step3">مرحله ۳: ساخت ویدیو</a></div>
+    </section>
+    <section class="section card" id="step1"><div class="step-head"><div class="num">۱</div><div><h2>از محصولت یک عکس معمولی بگیر</h2><p class="muted">لازم نیست استودیو، دوربین حرفه‌ای یا نورپردازی خاص داشته باشی.</p></div></div><p>با گوشی یک عکس واضح از محصولت بگیر. تا حد ممکن کل محصول داخل کادر باشد و جزئیات اصلی دیده شوند. اگر محصولت پشت و رو، چند زاویه یا چند رنگ مهم دارد، عکس آن‌ها را هم آماده کن.</p><div class="tip"><strong>نکته مهم:</strong> هوش مصنوعی نباید جزئیاتی را که در عکس دیده نمی‌شوند حدس بزند. برای محصولاتی مثل لباس، کیف یا کفش، اگر نمایش پشت محصول مهم است، بهتر است عکس پشت را هم بدهی.</div></section>
+    <section class="section card" id="step2"><div class="step-head"><div class="num">۲</div><div><h2>عکس خام را با ChatGPT حرفه‌ای کن</h2><p class="muted">عکس معمولی محصول را همراه پرامپت زیر برای ChatGPT بفرست.</p></div></div><div class="links"><a class="link-btn" href="https://chatgpt.com/" target="_blank" rel="noopener">باز کردن ChatGPT ↗</a></div><div class="prompt-box"><div class="prompt-top"><div class="prompt-title">PROMPT 01 — ساخت تصویر حرفه‌ای محصول</div><button onclick="copyPrompt('prompt1')">کپی پرامپت</button></div><pre id="prompt1">Use the uploaded image as the STRICT and EXACT source-of-truth reference for the real product.
+
+Create a clean, ultra-realistic, premium professional e-commerce product reference image from this ordinary product photo.
+
+CRITICAL PRODUCT PRESERVATION:
+The final product must remain exactly the same real product shown in the uploaded image.
+
+Preserve with maximum accuracy:
+- exact shape and proportions
+- exact colors
+- exact materials and textures
+- exact stitching, seams and construction
+- exact buttons, zippers, pockets and hardware
+- exact patterns, prints, logos and branding
+- every visible design detail
+
+Do NOT redesign, beautify, reinterpret or modify the actual product.
+Do NOT add or remove any product features.
+Do NOT invent details that are not visible in the original image.
+Do NOT change colors, logos or text.
+
+Professionally improve:
+- background
+- lighting
+- exposure
+- white balance
+- sharpness
+- perspective
+- product presentation
+
+Place the exact product in a clean, premium, neutral commercial studio environment with soft professional lighting and realistic natural shadows.
+
+Keep the complete product clearly visible.
+
+The final result must look like a real professional product photograph, not an AI-generated redesign.
+
+If any side or detail is not visible in the reference image, do NOT invent it.
+
+High resolution.
+Ultra-photorealistic.
+Premium commercial product photography.
+Suitable as a clean reference image for AI video generation.
+
+PRODUCT TYPE: [Write your product type here]</pre></div><div class="example"><strong>مثال برای خط آخر:</strong><br>PRODUCT TYPE: Women's handbag<br>PRODUCT TYPE: Perfume bottle<br>PRODUCT TYPE: Children's clothing</div><div class="tip success">وقتی عکس حرفه‌ای آماده شد، آن را ذخیره کن. این تصویر مرجع را در مرحله بعد به Google Flow می‌دهی.</div></section>
+    <section class="section card" id="step3"><div class="step-head"><div class="num">۳</div><div><h2>عکس حرفه‌ای را در Google Flow به ویدیو تبدیل کن</h2><p class="muted">یک پروژه جدید بساز، تصویر را به‌عنوان مرجع اضافه کن و پرامپت دوم را وارد کن.</p></div></div><div class="links"><a class="link-btn" href="https://labs.google/fx/tools/flow" target="_blank" rel="noopener">باز کردن Google Flow ↗</a></div><h3>تنظیمات پیشنهادی</h3><div class="settings"><div class="setting"><b>Mode</b><small>Video</small></div><div class="setting"><b>Input</b><small>Ingredients / Reference</small></div><div class="setting"><b>Aspect Ratio</b><small>9:16</small></div><div class="setting"><b>Outputs</b><small>x1</small></div><div class="setting"><b>Model</b><small>Omni Flash</small></div><div class="setting"><b>Duration</b><small>8 seconds</small></div></div><div class="tip"><strong>درباره سهمیه رایگان:</strong> مقدار اعتبار رایگان و هزینه هر Generation ممکن است تغییر کند. قبل از ساخت، عدد اعتبار نمایش‌داده‌شده کنار Generate را چک کن. در تنظیمات نمونه‌ای که برای این آموزش استفاده شد، امکان تست چند خروجی با سهمیه روزانه رایگان وجود داشت.</div><div class="prompt-box"><div class="prompt-top"><div class="prompt-title">PROMPT 02 — تبدیل محصول به ویدیوی تبلیغاتی</div><button onclick="copyPrompt('prompt2')">کپی پرامپت</button></div><pre id="prompt2">Use the uploaded reference image as the STRICT and EXACT product reference.
+
+Create one seamless, ultra-photorealistic, premium 8-second vertical Instagram Reels commercial featuring the exact product shown in the uploaded reference image.
+
+CRITICAL PRODUCT ACCURACY:
+Preserve the exact product shape, proportions, colors, materials, textures, construction, stitching, hardware, patterns, branding and every visible design detail.
+
+Do NOT redesign, simplify, reinterpret, invent, remove or modify any part of the product.
+
+If multiple color variations of the same product are visible in the reference image, showcase them sequentially with smooth seamless transitions.
+
+Present the product in the most natural and commercially appropriate way.
+
+If the product is clothing:
+Place the exact garment naturally on a realistic, suitable model. Show the front, side and back through natural movement.
+
+If the product is an accessory:
+Show it being realistically worn or used by a suitable model.
+
+If the product is not wearable:
+Present it in a premium realistic commercial environment using elegant cinematic camera movement.
+
+Keep the product clearly visible throughout the entire video.
+
+CAMERA:
+One seamless cinematic shot.
+Smooth stabilized camera movement.
+No sudden zooms.
+Do not crop important product details.
+
+STYLE:
+Premium high-end commercial advertising.
+Ultra-photorealistic.
+Realistic materials and textures.
+Professional soft lighting.
+Natural shadows.
+Accurate product visualization.
+Premium Instagram Reels aesthetic.
+
+No product distortion.
+No morphing.
+No duplicated objects.
+No extra product parts.
+No added text.
+No subtitles.
+No added logos.
+
+FORMAT:
+Vertical 9:16.
+8 seconds.
+Premium Instagram Reels advertisement.
+
+PRODUCT TYPE: [Your product]
+TARGET MODEL: [Optional]
+SPECIAL ACTION: [Describe the movement you want]</pre></div><h3>نمونه برای لباس بچگانه</h3><div class="prompt-box"><div class="prompt-top"><div class="prompt-title">مثال شخصی‌سازی سه خط آخر</div><button onclick="copyPrompt('examplePrompt')">کپی مثال</button></div><pre id="examplePrompt">PRODUCT TYPE: Children's coat
+TARGET MODEL: A cute, natural-looking 8-year-old girl with age-appropriate styling
+SPECIAL ACTION: Walk naturally toward the camera, smoothly turn around to show the side and full back of the garment, then turn back toward the camera with a warm natural smile.
+
+Use the exact same girl throughout the entire video.
+Keep her face, hairstyle, body proportions, age and identity consistent.
+She must look like a real child fashion model with natural, age-appropriate styling.
+No adult makeup, no high heels, no suggestive posing.</pre></div><div class="tip success"><strong>برای نتیجه بهتر:</strong> نوع محصول، مدل مناسب و حرکت موردنظرت را دقیق بنویس. هرچه تصویر مرجع تمیزتر و دستور شفاف‌تر باشد، احتمال حفظ جزئیات واقعی محصول بیشتر می‌شود.</div></section>
+    <section class="section card"><h2>خلاصه سریع</h2><p>۱) یک عکس معمولی از محصول بگیر.<br>۲) عکس + پرامپت اول را به ChatGPT بده.<br>۳) تصویر حرفه‌ای خروجی را ذخیره کن.<br>۴) وارد Google Flow شو و New Project بساز.<br>۵) Video + Ingredients + 9:16 + Omni Flash + 8s را انتخاب کن.<br>۶) تصویر مرجع + پرامپت دوم را بده و خروجی را بساز.</p><div class="tip">هوش مصنوعی برای همه محصولات همیشه خروجی کاملاً یکسان و بی‌نقص نمی‌دهد. قبل از انتشار تبلیغ، جزئیات محصول، رنگ‌ها، لوگوها و فرم واقعی را با محصول اصلی تطبیق بده.</div></section>
+    <footer class="footer"><strong>SOHEIL AI SYSTEMS</strong><br>راهکارهای هوشمند برای تولید محتوا، اتوماسیون و رشد کسب‌وکار</footer>
+  </main>
+  <div class="copy-toast" id="toast">پرامپت کپی شد ✓</div>
+  <script>async function copyPrompt(id){const el=document.getElementById(id),text=el.innerText;try{await navigator.clipboard.writeText(text)}catch(e){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove()}const toast=document.getElementById('toast');toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1800)}</script>
+</body>
+</html>
